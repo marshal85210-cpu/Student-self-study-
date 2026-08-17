@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MAA LIBRARY — Janjara, Senuar Gate, Sasaram, Bihar">
+<title>MAA LIBRARY | Sasaram</title>
+<style>
+:root{
+  --ink:#10233f;
+  --blue:#1769e0;
+  --sky:#eaf4ff;
+  --gold:#f4b942;
+  --white:#fff;
+  --muted:#617089;
+  --shadow:0 18px 50px rgba(16,35,63,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color:var(--ink); background:#f8fbff; line-height:1.6;
+}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+nav{
+  position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);border-bottom:1px solid #e8eef7;
+}
+.navbar{height:72px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.1rem}
+.logo{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--blue),#5aa6ff);color:white;font-size:21px;
+  box-shadow:0 8px 20px rgba(23,105,224,.25)
+}
+.links{display:flex;gap:25px;font-weight:700;font-size:.94rem}
+.links a:hover{color:var(--blue)}
+.hero{
+  min-height:620px;display:grid;place-items:center;overflow:hidden;
+  background:
+    radial-gradient(circle at 85% 20%,rgba(244,185,66,.24),transparent 26%),
+    radial-gradient(circle at 10% 80%,rgba(23,105,224,.13),transparent 30%),
+    linear-gradient(135deg,#eef7ff,#fff);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center;padding:75px 0}
+.badge{
+  display:inline-flex;gap:8px;align-items:center;padding:8px 13px;border-radius:999px;
+  background:#fff;border:1px solid #dce9f9;color:var(--blue);font-weight:800;font-size:.86rem;
+  box-shadow:0 7px 20px rgba(16,35,63,.06)
+}
+h1{font-size:clamp(2.8rem,7vw,5.5rem);line-height:.95;letter-spacing:-.05em;margin:20px 0}
+.hero h1 span{color:var(--blue)}
+.hero p{font-size:1.1rem;color:var(--muted);max-width:590px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{
+  padding:13px 20px;border-radius:12px;font-weight:800;display:inline-flex;gap:8px;
+  align-items:center;justify-content:center;transition:.2s
+}
+.btn-primary{background:var(--blue);color:white;box-shadow:0 10px 24px rgba(23,105,224,.24)}
+.btn-secondary{background:white;border:1px solid #dbe6f3}
+.btn:hover{transform:translateY(-2px)}
+.visual{
+  min-height:410px;border-radius:30px;background:white;box-shadow:var(--shadow);
+  padding:25px;position:relative;overflow:hidden;border:1px solid #e8eef7;
+}
+.book-stack{position:absolute;inset:0;display:grid;place-items:center}
+.book{
+  width:270px;height:185px;border-radius:16px;position:absolute;display:grid;place-items:center;
+  color:white;font-weight:900;box-shadow:0 20px 35px rgba(16,35,63,.18)
+}
+.book:nth-child(1){background:#1b4f9c;transform:rotate(-10deg) translate(-25px,18px)}
+.book:nth-child(2){background:#f0a91f;transform:rotate(4deg) translate(25px,-10px)}
+.book:nth-child(3){background:#e94b5f;transform:rotate(-2deg) translate(0,-55px)}
+.book span{font-size:1.55rem;text-align:center}
+.spark{position:absolute;font-size:30px}
+.s1{top:35px;right:42px}.s2{bottom:55px;left:35px}.s3{top:125px;left:35px}
+section{padding:85px 0}
+.section-head{text-align:center;margin-bottom:42px}
+.section-head h2{font-size:2.35rem;letter-spacing:-.03em}
+.section-head p{color:var(--muted);margin-top:8px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{
+  background:#fff;padding:28px;border-radius:20px;border:1px solid #e6edf6;box-shadow:0 10px 30px rgba(16,35,63,.06)
+}
+.icon{
+  width:48px;height:48px;border-radius:14px;background:var(--sky);display:grid;place-items:center;
+  font-size:23px;margin-bottom:18px
+}
+.card h3{margin-bottom:7px}.card p{color:var(--muted)}
+.about{background:#10233f;color:white}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about p{color:#d8e3f2;margin-top:14px}
+.info{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:26px;border-radius:22px
+}
+.info-row{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.info-row:last-child{border-bottom:0}.info-row b{min-width:90px}
+.contact-card{
+  display:grid;grid-template-columns:1fr 1fr;gap:24px;background:white;padding:30px;border-radius:24px;
+  box-shadow:var(--shadow);border:1px solid #e6edf6
+}
+.map{
+  min-height:260px;border-radius:18px;background:
+    linear-gradient(30deg,transparent 48%,rgba(23,105,224,.16) 49%,rgba(23,105,224,.16) 51%,transparent 52%),
+    linear-gradient(150deg,transparent 48%,rgba(244,185,66,.18) 49%,rgba(244,185,66,.18) 51%,transparent 52%),
+    #eef6ff;display:grid;place-items:center;text-align:center;padding:20px
+}
+.pin{font-size:45px}
+footer{padding:28px 0;background:#08172b;color:#b9c8db;text-align:center;font-size:.92rem}
+@media(max-width:800px){
+  .links{display:none}.hero-grid,.about-grid,.contact-card{grid-template-columns:1fr}
+  .hero{min-height:auto}.hero-grid{padding:55px 0}
+  .cards{grid-template-columns:1fr}
+  .visual{min-height:340px}
+}
+
+.scanner-section{background:#f8fbff}
+.scanner-box{max-width:760px;margin:auto;background:#fff;padding:30px;border-radius:24px;
+  border:1px solid #e6edf6;box-shadow:var(--shadow);text-align:center}
+#qr-reader{width:100%;max-width:520px;margin:20px auto}
+#scan-result{margin-top:15px;color:var(--muted);font-weight:700}
+
+
+.qr-section{background:#fff}
+.qr-card{max-width:520px;margin:auto;background:#fff;padding:30px;border-radius:24px;
+  border:1px solid #e6edf6;box-shadow:var(--shadow);text-align:center}
+.qr-card img{width:260px;height:260px;max-width:80%;margin:10px auto 18px;display:block}
+.qr-note{color:var(--muted);margin-bottom:18px}
+
+</style>
+</head>
+<body>
+<nav>
+  <div class="container navbar">
+    <a class="brand" href="#"><div class="logo">📚</div> MAA LIBRARY</a>
+    <div class="links">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#facilities">Facilities</a><a href="#qrcode">QR Code</a><a href="#scanner">Scanner</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <div class="badge">📍 Sasaram, Bihar</div>
+      <h1>MAA <span>LIBRARY</span></h1>
+      <p>शांत माहौल, पढ़ाई पर पूरा फोकस और बेहतर तैयारी के लिए आपका अपना लाइब्रेरी स्पेस।</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#contact">📍 Address देखें</a>
+        <a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&query=MAA+LIBRARY+Janjara+Senuar+Gate+Sasaram+Bihar" target="_blank" rel="noopener">🗺️ Google Maps</a>
+      </div>
+    </div>
+    <div class="visual" aria-label="Library illustration">
+      <div class="spark s1">✦</div><div class="spark s2">✧</div><div class="spark s3">✦</div>
+      <div class="book-stack">
+        <div class="book"><span>FOCUS<br>LEARN<br>GROW</span></div>
+        <div class="book"><span>KNOWLEDGE<br>IS POWER</span></div>
+        <div class="book"><span>MAA<br>LIBRARY</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="facilities">
+  <div class="container">
+    <div class="section-head">
+      <h2>क्यों चुनें MAA LIBRARY?</h2>
+      <p>पढ़ाई को आसान और focused बनाने के लिए एक simple, welcoming space.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="icon">🤫</div><h3>शांत वातावरण</h3><p>Concentration और self-study के लिए शांत माहौल।</p></div>
+      <div class="card"><div class="icon">💡</div><h3>Study Friendly</h3><p>लंबे study sessions के लिए साफ और comfortable setup.</p></div>
+      <div class="card"><div class="icon">📖</div><h3>Learning Space</h3><p>Exam preparation, reading और focused learning के लिए जगह।</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div>
+      <div class="badge">MAA LIBRARY</div>
+      <h2 style="font-size:2.5rem;margin-top:18px">आपकी पढ़ाई, आपका focus.</h2>
+      <p>MAA LIBRARY का उद्देश्य students और readers को पढ़ने के लिए एक बेहतर और distraction-free environment देना है।</p>
+    </div>
+    <div class="info">
+      <div class="info-row"><b>नाम</b><span>MAA LIBRARY</span></div>
+      <div class="info-row"><b>Address</b><span>Vill.- Janjara, Senuar Gate, Sasaram, Bihar</span></div>
+      <div class="info-row"><b>Location</b><span>Sasaram, Bihar</span></div>
+      <div class="info-row"><b>Owner</b><span>PRICE KUMAR</span></div>
+      <div class="info-row"><b>Mobile</b><span>9354168745</span></div>
+      <div class="info-row"><b>Timing</b><span>24 Hours Open</span></div>
+      <div class="info-row"><b>Monthly Fees</b><span>₹350</span></div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="qr-section" id="qrcode">
+  <div class="container">
+    <div class="section-head">
+      <h2>🔳 MAA LIBRARY QR Code</h2>
+      <p>Is QR code ko scan karke library ki basic details dekhi ja sakti hain.</p>
+    </div>
+    <div class="qr-card">
+      <img src="maa_library_qr.png" alt="MAA LIBRARY QR Code">
+      <div class="qr-note">PRICE KUMAR • 9354168745 • 24 Hours • ₹350/month</div>
+      <a class="btn btn-primary" href="maa_library_qr.png" download>⬇️ QR Code Save करें</a>
+    </div>
+  </div>
+</section>
+
+<section class="scanner-section" id="scanner">
+  <div class="container">
+    <div class="section-head">
+      <h2>📷 QR Scanner</h2>
+      <p>QR code scan karke MAA LIBRARY ki information open karein.</p>
+    </div>
+    <div class="scanner-box">
+      <div id="qr-reader"></div>
+      <div id="scan-result">Camera permission allow karke QR code scan karein.</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="section-head">
+      <h2>हमसे जुड़ें</h2>
+      <p>MAA LIBRARY तक पहुंचने के लिए नीचे दिए गए address को use करें.</p>
+    </div>
+    <div class="contact-card">
+      <div>
+        <h3 style="font-size:1.5rem">📍 हमारा पता</h3>
+        <p style="margin:12px 0 22px;color:var(--muted)">Vill.- Janjara, Senuar Gate,<br>Sasaram, Bihar<br><br><strong>Owner:</strong> PRICE KUMAR<br><strong>Mobile/WhatsApp:</strong> 9354168745<br><strong>Timing:</strong> 24 Hours Open<br><strong>Monthly Fees:</strong> ₹350</p>
+        <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=MAA+LIBRARY+Janjara+Senuar+Gate+Sasaram+Bihar" target="_blank" rel="noopener">Google Maps पर खोलें →</a><a class="btn btn-secondary" href="tel:9354168745">📞 Call करें</a>
+      </div>
+      <div class="map">
+        <div><div class="pin">📍</div><strong>MAA LIBRARY</strong><br><span style="color:var(--muted)">Janjara • Senuar Gate • Sasaram</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  © 2026 MAA LIBRARY · Janjara, Senuar Gate, Sasaram, Bihar
+</footer>
+
+<script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const result = document.getElementById("scan-result");
+  if (!window.Html5Qrcode) {
+    result.textContent = "Scanner library load nahi ho payi. Internet connection check karein.";
+    return;
+  }
+
+  const scanner = new Html5Qrcode("qr-reader");
+
+  function onScanSuccess(decodedText) {
+    result.textContent = "QR scan successful: " + decodedText;
+    if (/^https?:\/\//i.test(decodedText)) {
+      window.location.href = decodedText;
+    }
+  }
+
+  Html5Qrcode.getCameras().then(cameras => {
+    if (cameras && cameras.length) {
+      const cameraId = cameras[cameras.length - 1].id;
+      scanner.start(
+        cameraId,
+        { fps: 10, qrbox: { width: 250, height: 250 } },
+        onScanSuccess
+      ).catch(() => {
+        result.textContent = "Camera start nahi ho paya. Browser me camera permission allow karein.";
+      });
+    } else {
+      result.textContent = "Camera available nahi hai.";
+    }
+  }).catch(() => {
+    result.textContent = "Camera permission required hai.";
+  });
+});
+</script>
+
+</body>
+</html>
